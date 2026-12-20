@@ -10,7 +10,7 @@
 	<artifactId>pbmcore-claim-dynatrace-tracing-api</artifactId>
 	<name>dynatrace-tracing-api</name>
 	<version>1.0.0-SNAPSHOT</version>
-	<description>Dynatrace Tracing API</description>
+	<description>Dynatrace Tracing API changes</description>
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
